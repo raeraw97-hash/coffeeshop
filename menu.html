@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>القائمة | كافيه مأرب</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="assets/css/style.css">
+    <style>
+        .page-header-section { padding-top: 120px; background: linear-gradient(135deg, var(--dark), var(--dark-light)); color: var(--white); text-align: center; padding: 150px 0 80px; }
+        .page-header-section h1 { font-size: 3rem; margin-bottom: 15px; }
+        .page-header-section p { color: rgba(255,255,255,0.8); font-size: 1.2rem; }
+        .menu-page { padding: 80px 0; background: var(--light); }
+        .menu-category { margin-bottom: 60px; }
+        .menu-category-title { display: flex; align-items: center; gap: 15px; margin-bottom: 30px; }
+        .menu-category-title h2 { font-size: 2rem; color: var(--dark); }
+        .menu-category-title i { font-size: 1.5rem; color: var(--primary); }
+        .menu-list { display: grid; grid-template-columns: repeat(2, 1fr); gap: 25px; }
+        .menu-list-item { background: var(--white); padding: 25px; border-radius: var(--radius); box-shadow: var(--shadow); display: flex; justify-content: space-between; align-items: center; transition: var(--transition); }
+        .menu-list-item:hover { transform: translateX(-5px); box-shadow: var(--shadow-hover); }
+        .menu-list-info h3 { font-size: 1.2rem; color: var(--dark); margin-bottom: 5px; }
+        .menu-list-info p { color: var(--text-light); font-size: 0.9rem; }
+        .menu-list-price { font-size: 1.3rem; font-weight: 700; color: var(--primary); }
+        .menu-list-actions { display: flex; align-items: center; gap: 15px; }
+        @media (max-width: 768px) { .menu-list { grid-template-columns: 1fr; } }
+    </style>
+</head>
+<body>
+    <nav class="navbar scrolled">
+        <div class="container">
+            <a href="index.php" class="logo">
+                <div class="logo-icon">☕</div>
+                <span>كافيه مأرب</span>
+            </a>
+            <ul class="nav-links">
+                <li><a href="index.php">الرئيسية</a></li>
+                <li><a href="about.html">من نحن</a></li>
+                <li><a href="menu.html">القائمة</a></li>
+                <li><a href="reservation.html">الحجز</a></li>
+                <li><a href="contact.html">تواصل معنا</a></li>
+            </ul>
+            <div class="nav-actions">
+                <div class="cart-icon">
+                    <i class="fas fa-shopping-bag"></i>
+                    <span class="cart-count">0</span>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <section class="page-header-section">
+        <div class="container">
+            <h1>قائمتنا المميزة</h1>
+            <p>تشكيلة واسعة من المشروبات والحلويات والوجبات اللذيذة</p>
+        </div>
+    </section>
+
+    <section class="menu-page">
+        <div class="container">
+            <div class="menu-category">
+                <div class="menu-category-title">
+                    <i class="fas fa-coffee"></i>
+                    <h2>القهوة</h2>
+                </div>
+                <div class="menu-list">
+                    <div class="menu-list-item">
+                        <div class="menu-list-info">
+                            <h3>قهوة عربية أصيلة</h3>
+                            <p>قهوة عربية تقليدية مع الهيل والزعفران</p>
+                        </div>
+                        <div class="menu-list-actions">
+                            <span class="menu-list-price">25 ر.ي</span>
+                            <button class="btn-add-cart" data-id="1" data-name="قهوة عربية أصيلة" data-price="25"><i class="fas fa-plus"></i></button>
+                        </div>
+                    </div>
+                    <div class="menu-list-item">
+                        <div class="menu-list-info">
+                            <h3>إسبريسو كلاسيك</h3>
+                            <p>إسبريسو غني مع طبقة الكريما الذهبية</p>
+                        </div>
+                        <div class="menu-list-actions">
+                            <span class="menu-list-price">18 ر.ي</span>
+                            <button class="btn-add-cart" data-id="2" data-name="إسبريسو كلاسيك" data-price="18"><i class="fas fa-plus"></i></button>
+                        </div>
+                    </div>
+                    <div class="menu-list-item">
+                        <div class="menu-list-info">
+                            <h3>لاتيه فانيليا</h3>
+                            <p>قهوة لاتيه ناعمة مع نكهة الفانيليا</p>
+                        </div>
+                        <div class="menu-list-actions">
+                            <span class="menu-list-price">28 ر.ي</span>
+                            <button class="btn-add-cart" data-id="3" data-name="لاتيه فانيليا" data-price="28"><i class="fas fa-plus"></i></button>
+                        </div>
+                    </div>
+                    <div class="menu-list-item">
+                        <div class="menu-list-info">
+                            <h3>كابتشينو</h3>
+                            <p>كابتشينو إيطالي كلاسيكي</p>
+                        </div>
+                        <div class="menu-list-actions">
+                            <span class="menu-list-price">24 ر.ي</span>
+                            <button class="btn-add-cart" data-id="4" data-name="كابتشينو" data-price="24"><i class="fas fa-plus"></i></button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="menu-category">
+                <div class="menu-category-title">
+                    <i class="fas fa-mug-hot"></i>
+                    <h2>الشاي</h2>
+                </div>
+                <div class="menu-list">
+                    <div class="menu-list-item">
+                        <div class="menu-list-info">
+                            <h3>شاي كرك</h3>
+                            <p>شاي كرك هندي بالحليب والهيل</p>
+                        </div>
+                        <div class="menu-list-actions">
+                            <span class="menu-list-price">15 ر.ي</span>
+                            <button class="btn-add-cart" data-id="6" data-name="شاي كرك" data-price="15"><i class="fas fa-plus"></i></button>
+                        </div>
+                    </div>
+                    <div class="menu-list-item">
+                        <div class="menu-list-info">
+                            <h3>شاي أخضر ياباني</h3>
+                            <p>شاي أخضر عالي الجودة مع الزنجبيل</p>
+                        </div>
+                        <div class="menu-list-actions">
+                            <span class="menu-list-price">20 ر.ي</span>
+                            <button class="btn-add-cart" data-id="7" data-name="شاي أخضر ياباني" data-price="20"><i class="fas fa-plus"></i></button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="menu-category">
+                <div class="menu-category-title">
+                    <i class="fas fa-ice-cream"></i>
+                    <h2>الحلويات</h2>
+                </div>
+                <div class="menu-list">
+                    <div class="menu-list-item">
+                        <div class="menu-list-info">
+                            <h3>كيكة التمر</h3>
+                            <p>كيكة التمر مع صوص الكراميل</p>
+                        </div>
+                        <div class="menu-list-actions">
+                            <span class="menu-list-price">35 ر.ي</span>
+                            <button class="btn-add-cart" data-id="10" data-name="كيكة التمر" data-price="35"><i class="fas fa-plus"></i></button>
+                        </div>
+                    </div>
+                    <div class="menu-list-item">
+                        <div class="menu-list-info">
+                            <h3>تشيز كيك</h3>
+                            <p>تشيز كيك نيويوركي مع صوص التوت</p>
+                        </div>
+                        <div class="menu-list-actions">
+                            <span class="menu-list-price">32 ر.ي</span>
+                            <button class="btn-add-cart" data-id="11" data-name="تشيز كيك" data-price="32"><i class="fas fa-plus"></i></button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <h3>☕ كافيه مأرب</h3>
+                    <p>وجهتك المثالية للقهوة العربية الأصيلة والمشروبات الفاخرة.</p>
+                    <div class="footer-social">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-whatsapp"></i></a>
+                    </div>
+                </div>
+                <div class="footer-links">
+                    <h4>روابط سريعة</h4>
+                    <ul>
+                        <li><a href="index.php">الرئيسية</a></li>
+                        <li><a href="about.html">من نحن</a></li>
+                        <li><a href="menu.html">القائمة</a></li>
+                        <li><a href="contact.html">تواصل معنا</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links">
+                    <h4>القائمة</h4>
+                    <ul>
+                        <li><a href="menu.html">القهوة</a></li>
+                        <li><a href="menu.html">الشاي</a></li>
+                        <li><a href="menu.html">الحلويات</a></li>
+                        <li><a href="menu.html">الوجبات</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links">
+                    <h4>الدعم</h4>
+                    <ul>
+                        <li><a href="contact.html">تواصل معنا</a></li>
+                        <li><a href="#">الأسئلة الشائعة</a></li>
+                        <li><a href="#">سياسة الخصوصية</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>© 2024 كافيه مأرب. جميع الحقوق محفوظة. | صنع بـ ❤️ في اليمن</p>
+            </div>
+        </div>
+    </footer>
+
+    <div class="cart-overlay"></div>
+    <div class="cart-sidebar">
+        <div class="cart-header">
+            <h3>سلة المشتريات</h3>
+            <button class="cart-close"><i class="fas fa-times"></i></button>
+        </div>
+        <div class="cart-items"></div>
+        <div class="cart-footer">
+            <div class="cart-total">
+                <span>الإجمالي:</span>
+                <span>0 ر.ي</span>
+            </div>
+            <button class="btn-checkout" onclick="window.location.href='checkout.php'">إتمام الطلب</button>
+        </div>
+    </div>
+
+    <script src="assets/js/main.js"></script>
+</body>
+</html>

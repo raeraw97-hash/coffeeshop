@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>من نحن | كافيه مأرب</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="assets/css/style.css">
+    <style>
+        .page-header-section { padding-top: 120px; background: linear-gradient(135deg, var(--dark), var(--dark-light)); color: var(--white); text-align: center; padding: 150px 0 80px; }
+        .page-header-section h1 { font-size: 3rem; margin-bottom: 15px; }
+        .page-header-section p { color: rgba(255,255,255,0.8); font-size: 1.2rem; }
+        .story-section { padding: 80px 0; }
+        .story-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 60px; align-items: center; }
+        .story-images { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; }
+        .story-images img { border-radius: var(--radius); box-shadow: var(--shadow); }
+        .story-content h2 { font-size: 2.5rem; color: var(--dark); margin-bottom: 20px; }
+        .story-content h2 span { color: var(--primary); }
+        .story-content p { color: var(--text-light); margin-bottom: 20px; line-height: 1.8; }
+        .values-section { background: var(--cream); padding: 80px 0; }
+        .values-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 30px; }
+        .value-card { background: var(--white); padding: 40px 30px; border-radius: var(--radius); text-align: center; box-shadow: var(--shadow); transition: var(--transition); }
+        .value-card:hover { transform: translateY(-10px); box-shadow: var(--shadow-hover); }
+        .value-icon { width: 70px; height: 70px; background: linear-gradient(135deg, var(--gold), var(--accent)); border-radius: 50%; display: flex; align-items: center; justify-content: center; margin: 0 auto 20px; font-size: 1.8rem; color: var(--dark); }
+        .value-card h3 { font-size: 1.3rem; color: var(--dark); margin-bottom: 12px; }
+        .value-card p { color: var(--text-light); font-size: 0.95rem; }
+        .team-section { padding: 80px 0; }
+        .team-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 30px; }
+        .team-card { background: var(--white); border-radius: var(--radius); overflow: hidden; box-shadow: var(--shadow); transition: var(--transition); text-align: center; }
+        .team-card:hover { transform: translateY(-8px); box-shadow: var(--shadow-hover); }
+        .team-image { height: 250px; background: linear-gradient(135deg, var(--primary), var(--primary-light)); display: flex; align-items: center; justify-content: center; font-size: 4rem; color: var(--white); }
+        .team-info { padding: 25px; }
+        .team-info h3 { font-size: 1.2rem; color: var(--dark); margin-bottom: 5px; }
+        .team-info p { color: var(--primary); font-weight: 600; }
+        @media (max-width: 992px) { .story-grid, .values-grid, .team-grid { grid-template-columns: repeat(2, 1fr); } }
+        @media (max-width: 768px) { .story-grid, .values-grid, .team-grid { grid-template-columns: 1fr; } }
+    </style>
+</head>
+<body>
+    <nav class="navbar scrolled">
+        <div class="container">
+            <a href="index.php" class="logo">
+                <div class="logo-icon">☕</div>
+                <span>كافيه مأرب</span>
+            </a>
+            <ul class="nav-links">
+                <li><a href="index.php">الرئيسية</a></li>
+                <li><a href="about.html">من نحن</a></li>
+                <li><a href="menu.html">القائمة</a></li>
+                <li><a href="reservation.html">الحجز</a></li>
+                <li><a href="contact.html">تواصل معنا</a></li>
+            </ul>
+            <div class="nav-actions">
+                <div class="cart-icon">
+                    <i class="fas fa-shopping-bag"></i>
+                    <span class="cart-count">0</span>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <section class="page-header-section">
+        <div class="container">
+            <h1>قصتنا</h1>
+            <p>من حلم إلى حقيقة، رحلة كافيه مأرب</p>
+        </div>
+    </section>
+
+    <section class="story-section">
+        <div class="container">
+            <div class="story-grid">
+                <div class="story-images">
+                    <img src="https://images.unsplash.com/photo-1442512595331-e89e73853f31?w=400" alt="قهوة">
+                    <img src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?w=400" alt="كافيه">
+                </div>
+                <div class="story-content">
+                    <h2>نحن <span>كافيه مأرب</span></h2>
+                    <p>انطلق كافيه مأرب في عام 2020 من شغف عميق بفن القهوة العربية الأصيلة. نحن نؤمن بأن كل فنجان قهوة يحكي قصة، ونحن هنا لنروي لك أجمل القصص.</p>
+                    <p>نختار حبوب القهوة بعناية فائقة من أفضل المزارع اليمنية والعالمية، ونحمصها بأيدي خبراء لنضمن لك تجربة لا مثيل لها في كل زيارة.</p>
+                    <p>هدفنا ليس فقط تقديم قهوة ممتازة، بل خلق مكان يجمع الناس ويصنع ذكريات لا تُنسى.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="values-section">
+        <div class="container">
+            <div class="section-title">
+                <h2>قيمنا <span>الأساسية</span></h2>
+                <p>المبادئ التي نلتزم بها في كل ما نقدمه</p>
+            </div>
+            <div class="values-grid">
+                <div class="value-card">
+                    <div class="value-icon"><i class="fas fa-gem"></i></div>
+                    <h3>الجودة</h3>
+                    <p>نختار أفضل المكونات ونراقب الجودة في كل خطوة</p>
+                </div>
+                <div class="value-card">
+                    <div class="value-icon"><i class="fas fa-handshake"></i></div>
+                    <h3>الأمانة</h3>
+                    <p>نصدق عملائنا في كل ما نقدمه من منتجات وخدمات</p>
+                </div>
+                <div class="value-card">
+                    <div class="value-icon"><i class="fas fa-lightbulb"></i></div>
+                    <h3>الإبداع</h3>
+                    <p>نبتكر دائماً لنقدم تجارب فريدة ومميزة</p>
+                </div>
+                <div class="value-card">
+                    <div class="value-icon"><i class="fas fa-heart"></i></div>
+                    <h3>الشغف</h3>
+                    <p>نحب ما نفعله ونضع قلوبنا في كل فنجان</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="team-section">
+        <div class="container">
+            <div class="section-title">
+                <h2>فريقنا <span>المتميز</span></h2>
+                <p>الأشخاص الذين يصنعون السحر خلف الكواليس</p>
+            </div>
+            <div class="team-grid">
+                <div class="team-card">
+                    <div class="team-image"><i class="fas fa-user"></i></div>
+                    <div class="team-info">
+                        <h3>أحمد محمد</h3>
+                        <p>المدير العام</p>
+                    </div>
+                </div>
+                <div class="team-card">
+                    <div class="team-image"><i class="fas fa-user"></i></div>
+                    <div class="team-info">
+                        <h3>سارة علي</h3>
+                        <p>خبيرة القهوة</p>
+                    </div>
+                </div>
+                <div class="team-card">
+                    <div class="team-image"><i class="fas fa-user"></i></div>
+                    <div class="team-info">
+                        <h3>خالد عبدالله</h3>
+                        <p>رئيس الطهاة</p>
+                    </div>
+                </div>
+                <div class="team-card">
+                    <div class="team-image"><i class="fas fa-user"></i></div>
+                    <div class="team-info">
+                        <h3>فاطمة أحمد</h3>
+                        <p>مديرة التسويق</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <h3>☕ كافيه مأرب</h3>
+                    <p>وجهتك المثالية للقهوة العربية الأصيلة والمشروبات الفاخرة.</p>
+                    <div class="footer-social">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-whatsapp"></i></a>
+                    </div>
+                </div>
+                <div class="footer-links">
+                    <h4>روابط سريعة</h4>
+                    <ul>
+                        <li><a href="index.php">الرئيسية</a></li>
+                        <li><a href="about.html">من نحن</a></li>
+                        <li><a href="menu.html">القائمة</a></li>
+                        <li><a href="contact.html">تواصل معنا</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links">
+                    <h4>القائمة</h4>
+                    <ul>
+                        <li><a href="menu.html">القهوة</a></li>
+                        <li><a href="menu.html">الشاي</a></li>
+                        <li><a href="menu.html">الحلويات</a></li>
+                        <li><a href="menu.html">الوجبات</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links">
+                    <h4>الدعم</h4>
+                    <ul>
+                        <li><a href="contact.html">تواصل معنا</a></li>
+                        <li><a href="#">الأسئلة الشائعة</a></li>
+                        <li><a href="#">سياسة الخصوصية</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>© 2024 كافيه مأرب. جميع الحقوق محفوظة. | صنع بـ ❤️ في اليمن</p>
+            </div>
+        </div>
+    </footer>
+
+    <div class="cart-overlay"></div>
+    <div class="cart-sidebar">
+        <div class="cart-header">
+            <h3>سلة المشتريات</h3>
+            <button class="cart-close"><i class="fas fa-times"></i></button>
+        </div>
+        <div class="cart-items"></div>
+        <div class="cart-footer">
+            <div class="cart-total">
+                <span>الإجمالي:</span>
+                <span>0 ر.ي</span>
+            </div>
+            <button class="btn-checkout" onclick="window.location.href='checkout.php'">إتمام الطلب</button>
+        </div>
+    </div>
+
+    <script src="assets/js/main.js"></script>
+</body>
+</html>
